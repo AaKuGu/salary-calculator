@@ -1,5 +1,7 @@
 import localFont from "next/font/local";
 import "./globals.css";
+import Footer from "./components/Footer";
+import Navbar from "./components/Navbar";
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -23,7 +25,12 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <Navbar />
+        <div className="bg-gray-200 text-center py-3 text-gray-500 text-sm">
+          📢 Ad Space 728x90 - Top Banner
+        </div>
         {children}
+        <Footer />
       </body>
     </html>
   );
