@@ -9,6 +9,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { Calculator, Menu, X, ChevronDown } from "lucide-react";
+import Logo from "./Logo";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -19,14 +20,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2 group">
-            <div className="bg-gradient-to-br from-blue-600 to-indigo-600 p-2 rounded-lg group-hover:scale-110 transition-transform">
-              <Calculator className="w-6 h-6 text-white" />
-            </div>
-            <span className="text-xl font-bold text-gray-900">
-              US Salary<span className="text-blue-600">Calc</span>
-            </span>
-          </Link>
+          <Logo />
 
           <div className="hidden md:flex items-center space-x-8">
             <div className="relative">
