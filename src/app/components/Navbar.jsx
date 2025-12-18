@@ -28,9 +28,7 @@ export default function Navbar() {
             </span>
           </Link>
 
-          {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-8">
-            {/* Calculators Dropdown */}
             <div className="relative">
               <button
                 onMouseEnter={() => setIsDropdownOpen(true)}
@@ -41,7 +39,6 @@ export default function Navbar() {
                 <ChevronDown className="w-4 h-4" />
               </button>
 
-              {/* Dropdown Menu */}
               {isDropdownOpen && (
                 <div
                   onMouseEnter={() => setIsDropdownOpen(true)}
@@ -65,7 +62,7 @@ export default function Navbar() {
                     </div>
                   </Link>
 
-                  <Link
+                  {/* <Link
                     href="/hourly-to-salary"
                     className="block px-4 py-3 hover:bg-blue-50 transition-colors group"
                   >
@@ -114,7 +111,7 @@ export default function Navbar() {
                         </p>
                       </div>
                     </div>
-                  </Link>
+                  </Link> */}
                 </div>
               )}
             </div>

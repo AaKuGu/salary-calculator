@@ -3,8 +3,8 @@ import { Calculator, TrendingUp, DollarSign } from "lucide-react";
 import Calculator_Widget from "./components/Calculator_Widget";
 import Why_This_Matters from "./components/Why_This_Matters/Why_This_Matters";
 import FAQ from "./components/FAQ";
+import Horizontal_Ad_Space from "../components/Ad_Spaces/Horizontal_Ad_Space";
 
-// SEO Metadata (only works in server components!)
 export const metadata = {
   title:
     "US Salary Calculator 2025 - Calculate Take-Home Pay After Taxes | All 50 States",
@@ -24,7 +24,9 @@ export default function SalaryCalculatorPage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50">
       {/* Ad Unit - Top Banner */}
-
+      {process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true" && (
+        <Horizontal_Ad_Space />
+      )}
       {/* Hero Section - SERVER RENDERED */}
       <div className="max-w-6xl mx-auto px-4 py-8 md:py-12">
         <div className="text-center mb-8">
@@ -83,9 +85,9 @@ export default function SalaryCalculatorPage() {
         <Calculator_Widget />
 
         {/* Ad Unit - Mid Content */}
-        <div className="bg-gray-200 text-center py-6 text-gray-500 text-sm rounded-lg mb-8 shadow-sm">
-          📢 Ad Space 336x280 - Rectangle (Mid Content)
-        </div>
+        {process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true" && (
+          <Horizontal_Ad_Space />
+        )}
 
         {/* Why This Matters - SERVER RENDERED */}
         <div className="mb-8">
@@ -93,9 +95,9 @@ export default function SalaryCalculatorPage() {
         </div>
 
         {/* Ad Unit - Before FAQ */}
-        <div className="bg-gray-200 text-center py-6 text-gray-500 text-sm rounded-lg mb-8 shadow-sm">
-          📢 Ad Space 300x250 - Before FAQ
-        </div>
+        {process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true" && (
+          <Horizontal_Ad_Space />
+        )}
 
         {/* FAQ Section - SERVER RENDERED */}
         <div className="mb-8">
@@ -117,9 +119,9 @@ export default function SalaryCalculatorPage() {
         </div>
 
         {/* Ad Unit - Bottom Banner */}
-        <div className="bg-gray-200 text-center py-4 text-gray-500 text-sm rounded-lg mb-8 shadow-sm">
-          📢 Ad Space 728x90 - Bottom Banner
-        </div>
+        {process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true" && (
+          <Horizontal_Ad_Space />
+        )}
 
         {/* Social Proof / Trust Signals - SERVER RENDERED */}
         <div className="bg-white rounded-xl shadow-lg p-6 mb-8">
@@ -140,7 +142,7 @@ export default function SalaryCalculatorPage() {
         </div>
 
         {/* Related Calculators - SERVER RENDERED */}
-        <div className="bg-white rounded-xl shadow-lg p-6 md:p-8 mb-8">
+        {/* <div className="bg-white rounded-xl shadow-lg p-6 md:p-8 mb-8">
           <h3 className="text-2xl font-bold text-gray-900 mb-4">
             Related Calculators
           </h3>
@@ -202,7 +204,7 @@ export default function SalaryCalculatorPage() {
               </div>
             </a>
           </div>
-        </div>
+        </div> */}
       </div>
 
       {/* Footer - SERVER RENDERED */}

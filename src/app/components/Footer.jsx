@@ -25,7 +25,7 @@ export default function Footer() {
           </div>
 
           {/* Quick Links */}
-          <div>
+          {/* <div>
             <h4 className="font-bold text-lg mb-4">Calculators</h4>
             <ul className="space-y-2 text-sm text-gray-400">
               <li>
@@ -61,7 +61,7 @@ export default function Footer() {
                 </Link>
               </li>
             </ul>
-          </div>
+          </div> */}
 
           {/* Company Links */}
           <div>

@@ -34,9 +34,9 @@ export default function CalculatorWidget() {
       </div>
 
       {/* Ad Unit - After Results */}
-      <div className="bg-gray-200 text-center py-4 text-gray-500 text-sm rounded-lg mb-8 shadow-sm">
-        📢 Ad Space 728x90 - After Results
-      </div>
+      {process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true" && (
+        <Horizontal_Ad_Space />
+      )}
 
       {/* Tax Breakdown */}
       <div className="mb-8">

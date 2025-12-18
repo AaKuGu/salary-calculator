@@ -48,7 +48,7 @@ export default function AboutPage() {
 
   const stats = [
     { number: "50+", label: "States Covered", icon: "🗺️" },
-    { number: "100K+", label: "Calculations/Month", icon: "📊" },
+    // { number: "100K+", label: "Calculations/Month", icon: "📊" },
     { number: "2025", label: "Latest Tax Data", icon: "📅" },
     { number: "100%", label: "Free Forever", icon: "💚" },
   ];
@@ -74,14 +74,17 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50">
       {/* Hero Section */}
-      <div className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-16 md:py-24">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <div className="inline-flex items-center justify-center w-20 h-20 bg-white/20 rounded-full mb-6 backdrop-blur-sm">
-            <Calculator className="w-10 h-10 text-white" />
+      <div className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-8 md:py-16">
+        <div className="max-w-4xl mx-auto px-4 text-center ">
+          <div className={`flex gap-2 justify-center`}>
+            <div className="inline-flex items-center justify-center w-10 h-10 bg-white/20 rounded-full mb-6 backdrop-blur-sm">
+              <Calculator className="w-5 h-5 text-white" />
+            </div>
+            <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-6 ">
+              About US Salary Calculator
+            </h1>
           </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-            About US Salary Calculator
-          </h1>
+
           <p className="text-xl md:text-2xl text-blue-100 leading-relaxed max-w-3xl mx-auto">
             We're on a mission to make financial clarity accessible to every
             American. Free tools, accurate data, zero BS.
@@ -130,7 +133,7 @@ export default function AboutPage() {
         </div>
 
         {/* Stats Section */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mb-8">
           {stats.map((stat, index) => (
             <div
               key={index}

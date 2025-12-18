@@ -58,14 +58,16 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50">
       {/* Hero Section */}
-      <div className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-16 md:py-20">
+      <div className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-8 md:py-10">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <div className="inline-flex items-center justify-center w-20 h-20 bg-white/20 rounded-full mb-6 backdrop-blur-sm">
-            <Mail className="w-10 h-10 text-white" />
+          <div className={`flex gap-2 items-center justify-center`}>
+            <div className="inline-flex items-center justify-center w-10 h-10 bg-white/20 rounded-full mb-6 backdrop-blur-sm">
+              <Mail className="w-5 h-5 text-white" />
+            </div>
+            <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-6">
+              Get in Touch
+            </h1>
           </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-            Get in Touch
-          </h1>
           <p className="text-xl md:text-2xl text-blue-100 leading-relaxed max-w-2xl mx-auto">
             Have questions, feedback, or partnership inquiries? We'd love to
             hear from you.
