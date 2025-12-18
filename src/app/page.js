@@ -2,6 +2,14 @@ import React from "react";
 import { Calculator, Shield, Zap, ArrowRight } from "lucide-react";
 import Link from "next/link";
 
+export const metadata = {
+  title: "FinSalary - Free US Salary Calculator | Calculate Your Take Home Pay",
+  description:
+    "Free salary calculator for all 50 US states. Calculate your take-home pay after federal, state, and FICA taxes. Instant results in under 10 seconds.",
+  keywords:
+    "salary calculator, take home pay, tax calculator, paycheck calculator, US salary",
+};
+
 export default function Homepage() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-green-50 to-white">
