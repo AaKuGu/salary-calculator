@@ -2,7 +2,8 @@
 
 import React from "react";
 import Link from "next/link";
-import { Calculator, Mail, FileText, Shield } from "lucide-react";
+// import { Calculator, Mail, FileText, Shield } from "lucide-react";
+import { DollarSign, Mail, FileText, Shield } from "lucide-react";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -14,7 +15,7 @@ export default function Footer() {
           {/* Brand Section */}
           <div>
             <div className="flex items-center mb-4">
-              <Calculator className="w-6 h-6 text-blue-400 mr-2" />
+              <DollarSign className="w-6 h-6 text-green-600 mr-2" />
               <h4 className="font-bold text-lg">FinSalary</h4>
             </div>
             <p className="text-gray-400 text-sm">

@@ -10,6 +10,7 @@ import {
   Shield,
   Zap,
   Award,
+  DollarSign,
 } from "lucide-react";
 
 export const metadata = {
@@ -78,10 +79,10 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto px-4 text-center ">
           <div className={`flex gap-2 justify-center`}>
             <div className="inline-flex items-center justify-center w-10 h-10 bg-white/20 rounded-full mb-6 backdrop-blur-sm">
-              <Calculator className="w-5 h-5 text-white" />
+              <DollarSign className="w-6 h-6 text-white " />
             </div>
             <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-6 ">
-              About US Salary Calculator
+              About FinSalary
             </h1>
           </div>
 
