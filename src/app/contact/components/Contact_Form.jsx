@@ -23,15 +23,12 @@ const Contact_Form = () => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    // Simulate form submission (replace with actual API call later)
     setTimeout(() => {
       setIsSubmitted(true);
       setIsSubmitting(false);
       setFormData({ name: "", email: "", subject: "", message: "" });
     }, 1000);
 
-    // TODO: Add your form submission logic here
-    // Options: Formspree, Netlify Forms, EmailJS, or custom API
   };
 
   return (

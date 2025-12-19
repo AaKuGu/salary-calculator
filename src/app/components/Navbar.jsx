@@ -111,10 +111,10 @@ export default function Navbar() {
             </div>
 
             <Link
-              href="/blog"
+              href="/blogs"
               className="text-gray-700 hover:text-blue-600 font-medium transition-colors"
             >
-              Blog
+              Blogs
             </Link>
 
             <Link
