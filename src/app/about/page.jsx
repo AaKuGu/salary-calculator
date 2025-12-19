@@ -13,9 +13,9 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "About Us - US Salary Calculator | Free Tax & Salary Tools",
+  title: "About Us",
   description:
-    "Learn about our mission to help Americans make smarter financial decisions with accurate, free salary calculators and tax tools for all 50 states.",
+    "Learn about FinSalary's mission to provide free, accurate salary calculators for Americans. Helping you make smarter financial decisions since 2024.",
 };
 
 export default function AboutPage() {
