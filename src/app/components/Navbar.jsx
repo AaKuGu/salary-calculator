@@ -124,12 +124,12 @@ export default function Navbar() {
               About
             </Link>
 
-            <Link
+            {/* <Link
               href="/contact"
               className="text-gray-700 hover:text-blue-600 font-medium transition-colors"
             >
               Contact
-            </Link>
+            </Link> */}
 
             {/* CTA Button */}
             <Link
@@ -169,7 +169,7 @@ export default function Navbar() {
                 >
                   💰 Salary Calculator
                 </Link>
-                <Link
+                {/* <Link
                   href="/hourly-to-salary"
                   onClick={() => setIsMenuOpen(false)}
                   className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
@@ -189,17 +189,17 @@ export default function Navbar() {
                   className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
                 >
                   🎯 401(k) Calculator
-                </Link>
+                </Link> */}
               </div>
 
               {/* Mobile Other Links */}
               <div className="border-t border-gray-100 pt-3 space-y-2">
                 <Link
-                  href="/blog"
+                  href="/blogs"
                   onClick={() => setIsMenuOpen(false)}
                   className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
                 >
-                  Blog
+                  Blogs
                 </Link>
                 <Link
                   href="/about"
@@ -208,13 +208,13 @@ export default function Navbar() {
                 >
                   About
                 </Link>
-                <Link
+                {/* <Link
                   href="/contact"
                   onClick={() => setIsMenuOpen(false)}
                   className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition-colors"
                 >
                   Contact
-                </Link>
+                </Link> */}
               </div>
 
               {/* Mobile CTA */}

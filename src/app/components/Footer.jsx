@@ -10,12 +10,12 @@ export default function Footer() {
   return (
     <footer className="bg-gray-900 text-white py-8 md:py-12">
       <div className="max-w-6xl mx-auto px-4">
-        <div className="grid md:grid-cols-4 gap-8 mb-8">
+        <div className="grid md:grid-cols-2 gap-8 mb-8 ">
           {/* Brand Section */}
           <div>
             <div className="flex items-center mb-4">
               <Calculator className="w-6 h-6 text-blue-400 mr-2" />
-              <h4 className="font-bold text-lg">US Salary Calculator</h4>
+              <h4 className="font-bold text-lg">FinSalary</h4>
             </div>
             <p className="text-gray-400 text-sm">
               Free salary and tax calculators for all 50 US states. Make
@@ -107,7 +107,7 @@ export default function Footer() {
           </div>
 
           {/* Resources */}
-          <div>
+          {/* <div>
             <h4 className="font-bold text-lg mb-4">Resources</h4>
             <ul className="space-y-2 text-sm text-gray-400">
               <li>
@@ -143,15 +143,13 @@ export default function Footer() {
                 </a>
               </li>
             </ul>
-          </div>
+          </div> */}
         </div>
 
         {/* Bottom Bar */}
         <div className="border-t border-gray-800 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="text-gray-400 text-sm text-center md:text-left">
-              © {currentYear} US Salary Calculator. All rights reserved.
-            </p>
+            © {currentYear} FinSalary. All rights reserved.
             <div className="flex space-x-6 text-sm text-gray-400">
               <Link
                 href="/privacy"
@@ -165,12 +163,12 @@ export default function Footer() {
               >
                 Terms
               </Link>
-              <Link
+              {/* <Link
                 href="/contact"
                 className="hover:text-white transition-colors"
               >
                 Contact
-              </Link>
+              </Link> */}
             </div>
           </div>
           <p className="text-gray-500 text-xs text-center mt-4">
