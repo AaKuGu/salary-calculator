@@ -9,66 +9,16 @@ export const metadata = {
 };
 
 const blogs = [
-  {
-    slug: "how-to-negotiate-salary-2024",
-    title: "How to Negotiate Your Salary: 10 Proven Strategies for 2024",
-    excerpt:
-      "Master the art of salary negotiation with these proven tactics that helped professionals earn 15-30% more in their new roles.",
-    date: "December 15, 2024",
-    category: "Salary Negotiation",
-    image: "/blog/salary-negotiation.jpg",
-    readTime: "8 min read",
-  },
-  {
-    slug: "understanding-federal-tax-brackets",
-    title: "Understanding Federal Tax Brackets: Complete Guide for 2024",
-    excerpt:
-      "Decode the US tax system and learn how federal tax brackets actually work to optimize your take-home pay.",
-    date: "December 12, 2024",
-    category: "Taxes",
-    image: "/blog/tax-brackets.jpg",
-    readTime: "6 min read",
-  },
-  {
-    slug: "state-income-tax-comparison",
-    title: "Best States for Take-Home Pay: Complete Tax Comparison 2024",
-    excerpt:
-      "Discover which US states let you keep more of your paycheck and how relocating could boost your income by thousands.",
-    date: "December 10, 2024",
-    category: "Taxes",
-    image: "/blog/state-taxes.jpg",
-    readTime: "10 min read",
-  },
-  {
-    slug: "maximize-401k-contributions",
-    title: "How to Maximize Your 401(k) Contributions in 2024",
-    excerpt:
-      "Learn the updated contribution limits and smart strategies to build wealth while reducing your taxable income.",
-    date: "December 8, 2024",
-    category: "Retirement",
-    image: "/blog/401k.jpg",
-    readTime: "7 min read",
-  },
-  {
-    slug: "side-hustle-tax-guide",
-    title: "Side Hustle Taxes: What Every Freelancer Needs to Know",
-    excerpt:
-      "Navigate self-employment taxes, quarterly payments, and deductions to keep more of your side income.",
-    date: "December 5, 2024",
-    category: "Taxes",
-    image: "/blog/side-hustle.jpg",
-    readTime: "9 min read",
-  },
-  {
-    slug: "salary-vs-hourly-which-is-better",
-    title: "Salary vs Hourly Pay: Which Option Pays More in 2024?",
-    excerpt:
-      "Compare the real costs and benefits of salary versus hourly employment to make the best decision for your career.",
-    date: "December 3, 2024",
-    category: "Career",
-    image: "/blog/salary-vs-hourly.jpg",
-    readTime: "6 min read",
-  },
+  // {
+  //   slug: "how-to-calculate-take-home-pay",
+  //   title: "How to Calculate Your Take-Home Pay: Complete 2026 Guide",
+  //   excerpt:
+  //     "Learn exactly how to calculate your net salary after federal, state, and FICA taxes. Simple step-by-step guide with real examples.",
+  //   date: "December 20, 2025",
+  //   category: "Salary & Taxes",
+  //   image: "/blog/take-home-pay.jpg",
+  //   readTime: "7 min read",
+  // },
 ];
 
 const page = () => {
@@ -140,7 +90,7 @@ const page = () => {
                 <div className="flex items-center justify-between pt-4 border-t border-gray-100">
                   <span className="text-sm text-gray-500">{blog.date}</span>
                   <Link
-                    href={`/blog/${blog.slug}`}
+                    href={`/blogs/${blog.slug}`}
                     className="inline-flex items-center text-green-600 font-semibold hover:text-green-700 transition-colors"
                   >
                     Read More
