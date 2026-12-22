@@ -1,0 +1,11 @@
+import {Instagram,Facebook,Youtube} from "lucide-react";
+import styles from "./social-links.module.css";
+const profiles=[
+{name:"YouTube",href:"https://www.youtube.com/@FinSalary",icon:<Youtube size={20} strokeWidth={1.8}/>},
+{name:"Instagram",href:"https://www.instagram.com/finsalary/",icon:<Instagram size={20} strokeWidth={1.8}/>},
+{name:"Facebook",href:"https://www.facebook.com/finsalary/",icon:<Facebook size={20} strokeWidth={1.8}/>},
+{name:"X (Twitter)",href:"https://x.com/finsalary/",icon:<svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22H17l-4.9-7.1L5.9 22H2.7l7.4-8.5L.8 2h6.4l4.5 6.5L18.9 2ZM17.8 20h1.7L6.3 3.9H4.5L17.8 20Z"/></svg>},
+{name:"Threads",href:"https://www.threads.com/@finsalary",icon:<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M19.5 8.3C18.1 3.5 15.1 2 11.8 2 6 2 3.1 6.5 3.1 12c0 5.8 3.2 10 8.8 10 6.8 0 9.1-4.5 8.2-8.2-.9-3.5-4.7-4.8-8.1-4.2-3.2.5-5 2.3-4.3 4.6.8 2.6 4.4 3 6.6 1 2.6-2.4 2.1-7.4-.7-9.2-2.4-1.5-5-.3-6.2 1.3"/></svg>},
+{name:"Pinterest",href:"https://in.pinterest.com/finsalary/",icon:<svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.3-5.5s-.3-.7-.3-1.7c0-1.6.9-2.8 2.1-2.8 1 0 1.5.8 1.5 1.7 0 1-.6 2.5-1 3.9-.2 1.2.6 2.1 1.7 2.1 2 0 3.6-2.1 3.6-5.1 0-2.7-1.9-4.6-4.7-4.6-3.2 0-5.1 2.4-5.1 4.9 0 1 .4 1.9.9 2.4.1.1.1.3.1.4l-.3 1.1c0 .2-.2.3-.4.2-1.5-.7-2.5-2.7-2.5-4.3 0-3.5 2.6-6.8 7.6-6.8 4 0 7.1 2.9 7.1 6.7 0 3.9-2.5 7.1-6 7.1-1.2 0-2.3-.6-2.7-1.3l-.7 2.7c-.3 1-.9 2.1-1.3 2.8.8.2 1.7.4 2.7.4a10 10 0 1 0 0-20Z"/></svg>}
+];
+export default function SocialLinks(){return <div className={styles.social}><p className={styles.title}>Follow FinSalary</p><div className={styles.links}>{profiles.map(({name,href,icon})=><a key={name} href={href} target="_blank" rel="noopener noreferrer" aria-label={name+" (opens in a new tab)"} title={name}>{icon}</a>)}</div></div>}
