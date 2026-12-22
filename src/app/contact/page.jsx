@@ -15,13 +15,11 @@ export default function Contact() {
       </section>
       <section className="fs-wrap fs-section">
         <div className="fs-card fs-readable">
-          <h2>Contact details</h2>
-          <p>Our public email address is being set up. Please check back for email contact details.</p>
+          <h2>Email FinSalary</h2>
+          <p>Have a question, feedback about a guide or tool, a correction, or a partnership inquiry? Email us directly.</p>
+          <a className="fs-button" href="mailto:contact@finsalary.com">contact@finsalary.com ↗</a>
+          <p className="fs-spaced">This opens your email app. Please do not include sensitive personal or financial information.</p>
           <p>For updates, follow our official social channels below.</p>
-          <a className="fs-button" href="https://www.instagram.com/finsalary/" target="_blank" rel="noopener noreferrer">
-            FinSalary on Instagram
-          </a>
-          <p className="fs-spaced">Please do not share sensitive financial information through social media.</p>
         </div>
       </section>
     </main>

@@ -487,10 +487,11 @@ export default function PrivacyPage() {
                 
                 
                 <p>
-                  <strong>Contact:</strong>{" "}
-                  <a href="/contact" className="text-blue-600 hover:underline">
-                    Visit our Contact Page
+                  <strong>Public email:</strong>{" "}
+                  <a href="mailto:contact@finsalary.com" className="text-blue-600 hover:underline">
+                    contact@finsalary.com
                   </a>
+                  {" · "}<a href="/contact" className="text-blue-600 hover:underline">Contact page</a>
                 </p>
               </div>
             </div>
