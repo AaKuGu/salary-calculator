@@ -1,3 +1,3 @@
-import {CategoryGrid,Method} from "../components/Library";
+import {CategoryGrid} from "../components/Library";
 export const metadata={title:"Finance Library",description:"Explore FinSalary's personal finance learning paths with plain-English explanations, worked examples and practical tools."};
-export default function FinanceLibrary(){return <main className="fs-main"><section className="fs-pagehero"><div className="fs-wrap"><div className="fs-kicker">LEARN IT</div><h1>Finance Library</h1><p>Start with the questions you have today. Build understanding one topic at a time.</p></div></section><div className="fs-wrap fs-section"><CategoryGrid/><div className="fs-section-heading fs-spaced"><div><h2>How each guide works</h2></div></div><Method/></div></main>;}
+export default function FinanceLibrary(){return <main className="fs-main"><section className="fs-pagehero"><div className="fs-wrap"><div className="fs-kicker">LEARN IT</div><h1>Finance Library</h1><p>Explore our first learning topic: credit scores and borrowing.</p></div></section><div className="fs-wrap fs-section"><CategoryGrid/></div></main>;}
