@@ -120,7 +120,7 @@ export default function PrivacyPage() {
                   approximate location (city/state level only)
                 </li>
                 <li>
-                  <strong>Contact Form:</strong> If you contact us, we collect
+                  <strong>Contact:</strong> If you contact us, we collect
                   your name and email (only when you voluntarily provide it)
                 </li>
               </ul>
@@ -396,13 +396,8 @@ export default function PrivacyPage() {
                 Contact Us
               </h3>
               <p>
-                If you have questions about your data, email us at{" "}
-                <a
-                  href="mailto:contact@finsalary.com"
-                  className="text-blue-600 hover:underline"
-                >
-                  contact@finsalary.com
-                </a>
+                For questions about your data, see our{" "}
+                <a href="/contact" className="text-blue-600 hover:underline">Contact page</a>
               </p>
             </div>
           </section>
@@ -453,13 +448,8 @@ export default function PrivacyPage() {
               </ul>
 
               <p>
-                To exercise these rights, contact us at{" "}
-                <a
-                  href="mailto:contact@finsalary.com"
-                  className="text-blue-600 hover:underline"
-                >
-                  contact@finsalary.com
-                </a>
+                For information about exercising these rights, see our{" "}
+                <a href="/contact" className="text-blue-600 hover:underline">Contact page</a>
               </p>
             </div>
           </section>
@@ -494,26 +484,10 @@ export default function PrivacyPage() {
                 please contact us:
               </p>
               <div className="bg-gray-50 rounded-lg p-6 space-y-2">
+                
+                
                 <p>
-                  <strong>Email:</strong>{" "}
-                  <a
-                    href="mailto:contact@finsalary.com"
-                    className="text-blue-600 hover:underline"
-                  >
-                    contact@finsalary.com
-                  </a>
-                </p>
-                <p>
-                  <strong>General Inquiries:</strong>{" "}
-                  <a
-                    href="mailto:contact@finsalary.com"
-                    className="text-blue-600 hover:underline"
-                  >
-                    contact@finsalary.com
-                  </a>
-                </p>
-                <p>
-                  <strong>Contact Form:</strong>{" "}
+                  <strong>Contact:</strong>{" "}
                   <a href="/contact" className="text-blue-600 hover:underline">
                     Visit our Contact Page
                   </a>

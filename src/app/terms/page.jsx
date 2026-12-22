@@ -511,26 +511,10 @@ export default function TermsPage() {
                 contact us:
               </p>
               <div className="bg-gray-50 rounded-lg p-6 space-y-2">
+                
+                
                 <p>
-                  <strong>Email:</strong>{" "}
-                  <a
-                    href="mailto:contact@finsalary.com"
-                    className="text-blue-600 hover:underline"
-                  >
-                    contact@finsalary.com
-                  </a>
-                </p>
-                <p>
-                  <strong>General Inquiries:</strong>{" "}
-                  <a
-                    href="mailto:contact@finsalary.com"
-                    className="text-blue-600 hover:underline"
-                  >
-                    contact@finsalary.com
-                  </a>
-                </p>
-                <p>
-                  <strong>Contact Form:</strong>{" "}
+                  <strong>Contact:</strong>{" "}
                   <a href="/contact" className="text-blue-600 hover:underline">
                     Visit our Contact Page
                   </a>
