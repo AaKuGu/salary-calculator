@@ -4,9 +4,9 @@ import React from "react";
 import { Shield, Eye, Lock, Cookie, Mail, AlertCircle } from "lucide-react";
 
 export const metadata = {
-  title: "Privacy Policy - US Salary Calculator",
+  title: "Privacy Policy - FinSalary",
   description:
-    "Learn how we protect your privacy and handle data on US Salary Calculator. We don't collect, store, or sell your personal information.",
+    "Learn how we protect your privacy and handle data on FinSalary. We don't collect, store, or sell your personal information.",
 };
 
 export default function PrivacyPage() {
@@ -120,7 +120,7 @@ export default function PrivacyPage() {
                   approximate location (city/state level only)
                 </li>
                 <li>
-                  <strong>Contact Form:</strong> If you contact us, we collect
+                  <strong>Contact:</strong> If you contact us, we collect
                   your name and email (only when you voluntarily provide it)
                 </li>
               </ul>
@@ -396,13 +396,8 @@ export default function PrivacyPage() {
                 Contact Us
               </h3>
               <p>
-                If you have questions about your data, email us at{" "}
-                <a
-                  href="mailto:privacy@ussalarycalculator.com"
-                  className="text-blue-600 hover:underline"
-                >
-                  privacy@ussalarycalculator.com
-                </a>
+                For questions about your data, see our{" "}
+                <a href="/contact" className="text-blue-600 hover:underline">Contact page</a>
               </p>
             </div>
           </section>
@@ -453,13 +448,8 @@ export default function PrivacyPage() {
               </ul>
 
               <p>
-                To exercise these rights, contact us at{" "}
-                <a
-                  href="mailto:privacy@ussalarycalculator.com"
-                  className="text-blue-600 hover:underline"
-                >
-                  privacy@ussalarycalculator.com
-                </a>
+                For information about exercising these rights, see our{" "}
+                <a href="/contact" className="text-blue-600 hover:underline">Contact page</a>
               </p>
             </div>
           </section>
@@ -494,29 +484,14 @@ export default function PrivacyPage() {
                 please contact us:
               </p>
               <div className="bg-gray-50 rounded-lg p-6 space-y-2">
+                
+                
                 <p>
-                  <strong>Email:</strong>{" "}
-                  <a
-                    href="mailto:privacy@ussalarycalculator.com"
-                    className="text-blue-600 hover:underline"
-                  >
-                    privacy@ussalarycalculator.com
+                  <strong>Public email:</strong>{" "}
+                  <a href="mailto:contact@finsalary.com" className="text-blue-600 hover:underline">
+                    contact@finsalary.com
                   </a>
-                </p>
-                <p>
-                  <strong>General Inquiries:</strong>{" "}
-                  <a
-                    href="mailto:hello@ussalarycalculator.com"
-                    className="text-blue-600 hover:underline"
-                  >
-                    hello@ussalarycalculator.com
-                  </a>
-                </p>
-                <p>
-                  <strong>Contact Form:</strong>{" "}
-                  <a href="/contact" className="text-blue-600 hover:underline">
-                    Visit our Contact Page
-                  </a>
+                  {" · "}<a href="/contact" className="text-blue-600 hover:underline">Contact page</a>
                 </p>
               </div>
             </div>
@@ -531,10 +506,10 @@ export default function PrivacyPage() {
             confidence.
           </p>
           <a
-            href="/salary-calculator"
+            href="/tools"
             className="inline-block bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-all shadow-lg"
           >
-            Try Calculator Now
+            Explore Tools
           </a>
         </div>
       </div>

@@ -10,9 +10,9 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Terms of Service - US Salary Calculator",
+  title: "Terms of Service - FinSalary",
   description:
-    "Terms and conditions for using US Salary Calculator. Read our user agreement and service guidelines.",
+    "Terms and conditions for using FinSalary. Read our user agreement and service guidelines.",
 };
 
 export default function TermsPage() {
@@ -87,14 +87,14 @@ export default function TermsPage() {
             </h2>
             <div className="prose max-w-none text-gray-700 space-y-4">
               <p>
-                By accessing or using US Salary Calculator ("the Service", "our
+                By accessing or using FinSalary ("the Service", "our
                 website", "we", "us"), you agree to be bound by these Terms of
                 Service ("Terms"). If you do not agree to these Terms, please do
                 not use our Service.
               </p>
               <p>
                 These Terms constitute a legally binding agreement between you
-                ("User", "you", "your") and US Salary Calculator. We reserve the
+                ("User", "you", "your") and FinSalary. We reserve the
                 right to update these Terms at any time. Continued use of the
                 Service after changes constitutes acceptance of the new Terms.
               </p>
@@ -109,7 +109,7 @@ export default function TermsPage() {
             </h2>
             <div className="prose max-w-none text-gray-700 space-y-4">
               <p>
-                US Salary Calculator provides free online tools to estimate
+                FinSalary provides free online tools to estimate
                 take-home pay after federal, state, and FICA taxes. Our Service
                 includes:
               </p>
@@ -228,7 +228,7 @@ export default function TermsPage() {
                   TO THE MAXIMUM EXTENT PERMITTED BY LAW:
                 </p>
                 <p className="text-yellow-900">
-                  US Salary Calculator, its owners, operators, employees, and
+                  FinSalary, its owners, operators, employees, and
                   affiliates shall NOT be liable for any direct, indirect,
                   incidental, consequential, or punitive damages arising from:
                 </p>
@@ -297,7 +297,7 @@ export default function TermsPage() {
             </h2>
             <div className="prose max-w-none text-gray-700 space-y-4">
               <p>
-                All content on US Salary Calculator, including but not limited
+                All content on FinSalary, including but not limited
                 to text, graphics, logos, calculator code, and design, is owned
                 by us or our licensors and is protected by copyright, trademark,
                 and other intellectual property laws.
@@ -493,7 +493,7 @@ export default function TermsPage() {
             <div className="prose max-w-none text-gray-700">
               <p>
                 These Terms, along with our Privacy Policy, constitute the
-                entire agreement between you and US Salary Calculator regarding
+                entire agreement between you and FinSalary regarding
                 use of the Service. They supersede all prior agreements or
                 understandings.
               </p>
@@ -511,29 +511,14 @@ export default function TermsPage() {
                 contact us:
               </p>
               <div className="bg-gray-50 rounded-lg p-6 space-y-2">
+                
+                
                 <p>
-                  <strong>Email:</strong>{" "}
-                  <a
-                    href="mailto:legal@ussalarycalculator.com"
-                    className="text-blue-600 hover:underline"
-                  >
-                    legal@ussalarycalculator.com
+                  <strong>Public email:</strong>{" "}
+                  <a href="mailto:contact@finsalary.com" className="text-blue-600 hover:underline">
+                    contact@finsalary.com
                   </a>
-                </p>
-                <p>
-                  <strong>General Inquiries:</strong>{" "}
-                  <a
-                    href="mailto:hello@ussalarycalculator.com"
-                    className="text-blue-600 hover:underline"
-                  >
-                    hello@ussalarycalculator.com
-                  </a>
-                </p>
-                <p>
-                  <strong>Contact Form:</strong>{" "}
-                  <a href="/contact" className="text-blue-600 hover:underline">
-                    Visit our Contact Page
-                  </a>
+                  {" · "}<a href="/contact" className="text-blue-600 hover:underline">Contact page</a>
                 </p>
               </div>
             </div>
@@ -553,7 +538,7 @@ export default function TermsPage() {
             professional advice.
           </p>
           <a
-            href="/salary-calculator"
+            href="/tools"
             className="inline-block bg-gradient-to-r from-green-600 to-emerald-600 text-white px-8 py-3 rounded-lg font-semibold hover:from-green-700 hover:to-emerald-700 transition-all shadow-lg"
           >
             I Understand - Use Calculator
