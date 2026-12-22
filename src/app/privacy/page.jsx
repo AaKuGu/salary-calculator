@@ -4,9 +4,9 @@ import React from "react";
 import { Shield, Eye, Lock, Cookie, Mail, AlertCircle } from "lucide-react";
 
 export const metadata = {
-  title: "Privacy Policy - US Salary Calculator",
+  title: "Privacy Policy - FinSalary",
   description:
-    "Learn how we protect your privacy and handle data on US Salary Calculator. We don't collect, store, or sell your personal information.",
+    "Learn how we protect your privacy and handle data on FinSalary. We don't collect, store, or sell your personal information.",
 };
 
 export default function PrivacyPage() {
@@ -398,10 +398,10 @@ export default function PrivacyPage() {
               <p>
                 If you have questions about your data, email us at{" "}
                 <a
-                  href="mailto:privacy@ussalarycalculator.com"
+                  href="mailto:contact@finsalary.com"
                   className="text-blue-600 hover:underline"
                 >
-                  privacy@ussalarycalculator.com
+                  contact@finsalary.com
                 </a>
               </p>
             </div>
@@ -455,10 +455,10 @@ export default function PrivacyPage() {
               <p>
                 To exercise these rights, contact us at{" "}
                 <a
-                  href="mailto:privacy@ussalarycalculator.com"
+                  href="mailto:contact@finsalary.com"
                   className="text-blue-600 hover:underline"
                 >
-                  privacy@ussalarycalculator.com
+                  contact@finsalary.com
                 </a>
               </p>
             </div>
@@ -497,19 +497,19 @@ export default function PrivacyPage() {
                 <p>
                   <strong>Email:</strong>{" "}
                   <a
-                    href="mailto:privacy@ussalarycalculator.com"
+                    href="mailto:contact@finsalary.com"
                     className="text-blue-600 hover:underline"
                   >
-                    privacy@ussalarycalculator.com
+                    contact@finsalary.com
                   </a>
                 </p>
                 <p>
                   <strong>General Inquiries:</strong>{" "}
                   <a
-                    href="mailto:hello@ussalarycalculator.com"
+                    href="mailto:contact@finsalary.com"
                     className="text-blue-600 hover:underline"
                   >
-                    hello@ussalarycalculator.com
+                    contact@finsalary.com
                   </a>
                 </p>
                 <p>
@@ -531,10 +531,10 @@ export default function PrivacyPage() {
             confidence.
           </p>
           <a
-            href="/salary-calculator"
+            href="/tools"
             className="inline-block bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-all shadow-lg"
           >
-            Try Calculator Now
+            Explore Tools
           </a>
         </div>
       </div>

@@ -14,35 +14,7 @@ const geistMono = localFont({
   weight: "100 900",
 });
 
-export const metadata = {
-  title: {
-    default: "FinSalary - Free US Salary & Finance Calculators",
-    template: "%s | FinSalary",
-  },
-  description:
-    "Free salary calculator for all 50 US states. Calculate your take-home pay after federal, state, and FICA taxes. Instant, accurate, and 100% free.",
-  keywords: [
-    "salary calculator",
-    "take home pay calculator",
-    "paycheck calculator",
-    "tax calculator",
-    "US salary",
-    "net pay calculator",
-  ],
-  authors: [{ name: "FinSalary" }],
-  openGraph: {
-    title: "FinSalary - Free US Salary Calculator",
-    description:
-      "Calculate your take-home pay across all 50 US states. Fast, accurate, and completely free.",
-    type: "website",
-    locale: "en_US",
-    siteName: "FinSalary",
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
-};
+export const metadata = { title: {default:"FinSalary | Understand Money. Build Wealth.",template:"%s | FinSalary"}, description:"Plain-English personal finance guides, real-life examples and practical tools for US workers and families.", authors:[{name:"FinSalary"}],openGraph:{title:"FinSalary | Understand Money. Build Wealth.",description:"Learn it. Calculate it. Apply it.",type:"website",locale:"en_US",siteName:"FinSalary"},robots:process.env.VERCEL_ENV==="preview"?{index:false,follow:false}:{index:true,follow:true}};
 
 export default function RootLayout({ children }) {
   return (
