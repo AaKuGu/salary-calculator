@@ -6,11 +6,11 @@ import { Shield, Eye, Lock, Cookie, Mail, AlertCircle } from "lucide-react";
 export const metadata = {
   title: "Privacy Policy - FinSalary",
   description:
-    "Learn how we protect your privacy and handle data on FinSalary. We don't collect, store, or sell your personal information.",
+    "Learn about calculator privacy, optional website analytics, and your privacy choices on FinSalary.",
 };
 
 export default function PrivacyPage() {
-  const lastUpdated = "December 16, 2024";
+  const lastUpdated = "December 25, 2026";
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50">
@@ -43,7 +43,7 @@ export default function PrivacyPage() {
             <p className="flex items-start">
               <span className="text-green-600 font-bold mr-2 mt-1">✓</span>
               <span>
-                <strong>We don't collect your salary data.</strong> All
+                <strong>We don't collect your calculator inputs.</strong> All
                 calculations happen in your browser.
               </span>
             </p>
@@ -57,8 +57,7 @@ export default function PrivacyPage() {
             <p className="flex items-start">
               <span className="text-green-600 font-bold mr-2 mt-1">✓</span>
               <span>
-                <strong>We use cookies for analytics only.</strong> To improve
-                user experience, not to track you.
+                <strong>Analytics is optional.</strong> Google Analytics is only loaded if you choose to allow analytics.
               </span>
             </p>
             <p className="flex items-start">
@@ -88,16 +87,15 @@ export default function PrivacyPage() {
                   We do NOT collect any personal information from our
                   calculators.
                 </strong>{" "}
-                When you use our salary calculator:
+                When you use our financial calculators:
               </p>
               <ul className="list-disc pl-6 space-y-2">
                 <li>
-                  Your salary inputs are processed entirely in your browser
+                  Your calculator inputs are processed entirely in your browser
                 </li>
                 <li>No data is sent to our servers</li>
                 <li>
-                  We cannot see what salary you entered or which state you
-                  selected
+                  We do not send your calculator inputs to Google Analytics
                 </li>
                 <li>
                   All calculations are client-side (JavaScript in your browser)
@@ -108,7 +106,7 @@ export default function PrivacyPage() {
                 Information We DO Collect
               </h3>
               <p>
-                We only collect anonymous usage data to improve our service:
+                With your permission, we use website usage data to improve our service. Google Analytics may use browser cookies or identifiers to measure visits; we do not intentionally send names, email addresses, account details or calculator inputs to Analytics:
               </p>
               <ul className="list-disc pl-6 space-y-2">
                 <li>
@@ -116,8 +114,7 @@ export default function PrivacyPage() {
                   browser type, device type (via Google Analytics)
                 </li>
                 <li>
-                  <strong>Technical Data:</strong> IP address (anonymized),
-                  approximate location (city/state level only)
+                  <strong>Technical Data:</strong> Device and browser information and approximate location derived by Google Analytics
                 </li>
                 <li>
                   <strong>Contact:</strong> If you contact us, we collect
@@ -151,8 +148,7 @@ export default function PrivacyPage() {
                 Analytics Cookies
               </h3>
               <p>
-                We use <strong>Google Analytics</strong> to understand how
-                visitors use our site. This helps us:
+                With your permission, we use <strong>Google Analytics</strong> to understand how visitors use our site. You may allow or reject analytics on the privacy choices panel and change that choice at any time using the Privacy choices button. You can still use all calculators without analytics. We have disabled advertising personalization in our Analytics tag. This helps us:
               </p>
               <ul className="list-disc pl-6 space-y-2">
                 <li>Identify which calculators are most popular</li>
@@ -231,7 +227,7 @@ export default function PrivacyPage() {
               <ul className="list-disc pl-6 space-y-2">
                 <li>Sell your data to third parties</li>
                 <li>
-                  Share your salary information (we don't even collect it!)
+                  Send your calculator inputs to Google Analytics
                 </li>
                 <li>Send you spam or unsolicited emails</li>
                 <li>Use your data for purposes other than listed above</li>
@@ -255,15 +251,15 @@ export default function PrivacyPage() {
                     Google Analytics
                   </p>
                   <p className="text-sm">
-                    Tracks website usage and performance.
+                    Measures website usage and performance when you allow analytics. Learn how Google uses information from sites and apps that use its services.
                   </p>
                   <a
-                    href="https://policies.google.com/privacy"
+                    href="https://policies.google.com/technologies/partner-sites"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-blue-600 hover:underline text-sm"
                   >
-                    View Google's Privacy Policy →
+                    How Google uses information from sites and apps →
                   </a>
                 </div>
 
@@ -321,7 +317,7 @@ export default function PrivacyPage() {
                   Our website uses HTTPS encryption for secure connections
                 </li>
                 <li>
-                  Salary calculations happen entirely in your browser
+                  Financial calculations happen entirely in your browser
                   (client-side)
                 </li>
                 <li>
@@ -349,7 +345,7 @@ export default function PrivacyPage() {
                 Opt-Out of Analytics
               </h3>
               <p>
-                Install{" "}
+                Use the Privacy choices button on any page to reject or withdraw analytics permission. You can also install{" "}
                 <a
                   href="https://tools.google.com/dlpage/gaoptout"
                   target="_blank"
