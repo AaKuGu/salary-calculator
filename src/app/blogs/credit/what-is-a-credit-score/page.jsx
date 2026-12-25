@@ -39,6 +39,14 @@ export default function CreditScoreGuide() {
       </div>
     </header>
     <article className={styles.articleWidth+" "+styles.article+" "+guide.guide}>
+      <section id="video" className={guide.videoSection} aria-labelledby="video-heading">
+        <h2 id="video-heading">Prefer to watch? Start here.</h2>
+        <p>Watch our full credit score explainer, or keep reading for the examples and practical next steps.</p>
+        <div className={guide.videoFrame}>
+          <iframe src="https://www.youtube-nocookie.com/embed/ZqP2WayLMwM" title="Credit Score: What It Is and Why It Matters | FinSalary" width="560" height="315" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowFullScreen />
+        </div>
+        <a className={guide.source} href="https://www.youtube.com/watch?v=ZqP2WayLMwM" target="_blank" rel="noopener noreferrer">Watch on YouTube <span aria-hidden="true">↗</span></a>
+      </section>
       <nav className={guide.contents} aria-label="In this guide"><strong>In this guide</strong><div>
         <a href="#meaning">What a score means</a><a href="#reports">Where it comes from</a><a href="#cost">A $20,000 loan example</a><a href="#factors">What affects your score</a><a href="#myths">Two common myths</a><a href="#check">Check your credit</a>
       </div></nav>
