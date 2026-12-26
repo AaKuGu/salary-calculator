@@ -6,6 +6,7 @@ export default function sitemap() {
     "/blogs",
     "/blogs/credit",
     "/blogs/credit/what-is-a-credit-score",
+    "/blogs/credit/what-is-a-good-credit-score",
     "/tools",
     "/tools/loan-comparison-calculator",
     "/about",
