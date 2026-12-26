@@ -12,12 +12,12 @@ const configs = {
 function Field({name,value,onChange,error}){
   const cfg=configs[name];return <div className={styles.field}><label htmlFor={"loan-"+name}>{cfg.label}</label><input id={"loan-"+name} type="number" inputMode={name==="months"?"numeric":"decimal"} min={cfg.min} max={cfg.max} step={cfg.step} value={value} onChange={e=>onChange(name,e.target.value)} aria-describedby={"loan-"+name+"-hint"+(error?" loan-"+name+"-error":"")} aria-invalid={!!error}/><small id={"loan-"+name+"-hint"}>{cfg.hint}</small>{error&&<p className={styles.error} id={"loan-"+name+"-error"}>{error}</p>}</div>;
 }
-export default function LoanCalculator(){
-  const [fields,setFields]=useState({...EXAMPLES.car});
+export default function LoanCalculator({primaryExample=EXAMPLES.car}={}){
+  const [fields,setFields]=useState({...primaryExample});
   const [example,setExample]=useState("car");
   const [reset,setReset]=useState(false);
   const {errors,result}=compareLoans(fields);
-  function choose(which){setFields({...EXAMPLES[which]});setExample(which);setReset(false)}
+  function choose(which){setFields({...((which==="car")?primaryExample:EXAMPLES[which])});setExample(which);setReset(false)}
   function edit(name,value){setFields(previous=>({...previous,[name]:value}));setExample(null);setReset(false)}
   function clear(){setFields({...EMPTY});setExample(null);setReset(true)}
   return <section id="loan-calculator" className={styles.calculator} aria-labelledby="loan-calculator-heading">
