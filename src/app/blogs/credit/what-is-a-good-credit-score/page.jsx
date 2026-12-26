@@ -62,7 +62,10 @@ export default function GoodCreditScoreGuide() {
     <article className={styles.articleWidth+" "+styles.article+" "+guide.guide}>
       <section id="video" className={guide.videoSection} aria-labelledby="video-heading">
         <h2 id="video-heading">Prefer to watch?</h2>
-        <p>Our companion video explains these same ranges and real-world examples. It is scheduled for December 26, 2026; the player will be available after the video is published.</p>
+        <p>Watch our companion video for the score ranges and real-world examples, or keep reading below. Playback is available once the video is published on YouTube.</p>
+        <div className={guide.videoFrame}>
+          <iframe src="https://www.youtube-nocookie.com/embed/_wWRB15FV7w" title="What Is a Good Credit Score? | FinSalary" width="560" height="315" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowFullScreen />
+        </div>
         <a className={guide.source} href="https://www.youtube.com/watch?v=_wWRB15FV7w" target="_blank" rel="noopener noreferrer">Open the video on YouTube <span aria-hidden="true">↗</span></a>
       </section>
       <nav className={guide.contents} aria-label="In this guide"><strong>In this guide</strong><div>
